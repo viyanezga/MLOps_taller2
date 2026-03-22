@@ -1,2 +1,2 @@
-# MLOps_taller2
-Taller 2
+# mlops_2026_03
+MLOps
